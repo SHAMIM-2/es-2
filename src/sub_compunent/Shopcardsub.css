@@ -1,0 +1,70 @@
+.shopcardsubmaindiv{
+    width: 90%;
+    height: 70vh;
+    padding: 2rem;
+    display: flex;
+    gap: 5rem;
+
+}
+.shopcardsubmaindiv .img{
+    width: 60rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.shopcardsubmaindiv img{
+    width: 40rem;
+    border-radius: 2rem;
+    transition: all 0.5s linear;
+}
+.shopcardsubmaindiv img:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.shopcardsubmaindiv .contents{
+    width: 30rem;
+    display: flex;
+   flex-direction: column;
+   gap: 1rem;
+   /* align-items: center; */
+   justify-content: center;
+}
+.shopcardsubmaindiv .contents h1{
+    font-size: 4rem;
+}
+.shopcardsubmaindiv .contents p{
+    font-size: 2rem;
+}
+.shopcardsubmaindiv .contents .price{
+    font-size: 3rem;
+    font-weight: bold;
+}
+.shopcardsubmaindiv .contents .mainprice{
+    font-size: 3rem;
+    text-decoration: line-through;
+    font-weight: bold;
+}
+
+
+.shopcardsubmaindiv button{
+    width: 11rem;
+    height: 4rem;
+    text-transform: capitalize;
+    font-size: 1.7rem;
+    font-weight: bold;
+    border-radius: 1rem;
+    transition: all 0.5s linear;
+    border-color: transparent;
+    box-shadow: var(--box-shadow);
+    cursor: pointer;
+    margin-top: 2rem;
+}
+.shopcardsubmaindiv button:hover{
+    background-color: var(--text-color);
+}
+
+.shopcardsubmaindiv .-btn{
+    margin-top: 3rem;
+    display: flex;
+    gap: 3rem;
+}

@@ -1,0 +1,21 @@
+[
+    {
+        "id":"0",
+        "title":"everyday fresh $ clean with our products",
+        "img":"/5.png",
+        "btn":"shop now"
+    },
+    {
+        "id":"1",
+        "title":"make your breakfast healthy and easy",
+        "img":"/6.png",
+        "btn":"shop now"
+    },
+    {
+        "id":"2",
+        "title":"the best organic products online",
+        "img":"/7.png",
+        "btn":"shop now"
+
+    }
+]

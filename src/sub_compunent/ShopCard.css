@@ -1,0 +1,49 @@
+.main-li-sop-card{
+    /* background-color: var(--text-color); */
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+    padding: 2rem;
+    box-shadow: var(--box-shadow);
+    gap: 1rem;
+}
+.main-li-sop-card img{
+    width: 25rem;
+    height: 25rem;
+    margin: 0 auto;
+
+}
+.main-li-sop-card .description{
+    font-size: 1.3rem;
+}
+.main-li-sop-card .price{
+    display: flex;
+    align-items: center;
+    font-size: 2rem;
+    margin-top: 1rem;
+}
+
+.main-li-sop-card span{
+    font-size: 2rem;
+}
+.main-li-sop-card .mainprice{
+    text-decoration: line-through;
+}
+
+.main-li-sop-card button{
+    width: 11rem;
+    height: 4rem;
+    text-transform: capitalize;
+    font-size: 1.7rem;
+    font-weight: bold;
+    border-radius: 1rem;
+    transition: all 0.5s linear;
+    border-color: transparent;
+    box-shadow: var(--box-shadow);
+    cursor: pointer;
+    margin-top: 2rem;
+}
+.main-li-sop-card button:hover{
+    background-color: var(--text-color);
+}

@@ -1,0 +1,137 @@
+.contact-main-section{
+    padding: 2rem;
+}
+.contact-main-section .contact-left{
+    display: flex;
+    flex-direction: column;
+    
+}
+.contact-main-section .contact-left .contact-header{
+    font-size: 4rem;
+    text-transform: capitalize;
+    color: rgb(185, 131, 15);
+    margin-bottom: 2rem;
+    margin-top: 6rem;
+    
+}
+.contact-main-section .contact-left .pera1{
+    font-size: 1.7rem;
+    letter-spacing: 0.5rem;
+    text-transform: capitalize;
+    margin-bottom: 2.5rem;
+
+}
+.contact-main-section .contact-left .pera2{
+    font-size: 1.4rem;
+    text-transform: capitalize;
+    word-spacing: 0.3rem;
+    margin-bottom: 15rem;
+}
+.contact-main-section .contact-left .pera3{
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+}
+.contact-main-section .contact-left span{
+    font-size: 2.5rem;
+    margin-right: 4rem;
+   
+}
+.contact-main-section .contact-left ul{
+    display: flex;
+    gap: 4rem;
+    font-size: 3rem;
+
+}
+.contact-main-section .contact-left ul a {
+    display: inline-block;      
+    transition: transform 0.5s ease, color 0.5s ease; 
+    color: rgb(93, 114, 114);
+}
+.contact-main-section .contact-left ul a:hover{
+    /* transform: rotate(360deg); */
+    color: rgb(42, 165, 48);
+    transform: scale(1.2);
+}
+.contact-main-section .contact-right{
+    width: 63rem;
+}
+.contact-main-section .contact-right form{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    /* align-items: center; */
+}
+.contact-main-section .name{
+    display: flex;
+    gap: 2rem;
+
+}
+.contact-main-section .name-first{
+    display: flex;
+    background-color: rgb(247, 247, 247);
+    flex-direction: column;
+    gap: 1rem;
+    font-size: 1.6rem;
+    text-transform: capitalize;
+}
+.contact-main-section .name-first input{
+    width: 30rem;
+    height: 4rem;
+    padding-left: 1rem;
+}
+.contact-main-section .name-lest{
+    display: flex;
+    background-color: rgb(247, 247, 247);
+    flex-direction: column;
+    gap: 1rem;
+    font-size: 1.6rem;
+    text-transform: capitalize;
+    
+}
+.contact-main-section .name-lest input{
+    width: 30rem;
+    height: 4rem;
+    padding-left: 1rem;
+}
+.contact-main-section .email-box{
+    font-size: 1.6rem;
+    text-transform: capitalize;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    /* background-color: aqua; */
+}
+.contact-main-section .email-input{
+    width: 62rem;
+    height: 4rem;
+    padding-left: 1rem;
+}
+.contact-main-section .mess{
+    display: flex;
+    flex-direction: column;
+    font-size: 1.6rem;
+    text-transform: capitalize;
+    
+}
+.contact-main-section textarea{
+    padding: 1rem;
+    width: 62rem;
+}
+.contact-main-section .btn{
+    display: flex;
+    justify-content: end;
+}
+.contact-main-section .btn button{
+    padding: 1rem 3rem;
+    text-transform: capitalize;
+    font-weight: bold;
+    border-radius: 1rem;
+    box-shadow: var(--box-shadow);
+    border-color: transparent;
+    margin-top: 1rem;
+    margin-right: 1rem;
+
+}

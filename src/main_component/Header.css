@@ -1,0 +1,302 @@
+header .contener{
+    /* background-color: var(--main-color); */
+    /* box-shadow: var(--box-shadow); */
+    margin-bottom: 0.5rem;
+    /* height: 12rem; */
+   
+}
+
+
+
+.header-top{
+    padding: 1rem;
+    height: 7rem;
+    box-shadow: var(--box-shadow);
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+    
+
+    
+}
+.header-top .header-top-left p{
+    font-size: 5rem;
+    text-transform: uppercase;
+    font-weight: bolder;
+    color: var(--text-color);
+}
+
+.header-top .header-top-center{
+    display: flex;
+    /* background-color: aquamarine; */
+
+    align-items: center;
+    padding: 2rem 4rem;
+    border: 0.1rem solid black;
+    gap: 3rem;
+    border-radius: 6rem;
+}
+.header-top-center p{
+    font-size: 1.6rem;
+    text-transform: capitalize;
+    
+    border-right: 0.1rem solid black;
+    padding-right: 2rem;
+    cursor: pointer;
+   
+}
+.header-top-center .perent{
+    position: relative;
+}
+.header-top-center .header-top-center-input{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    width: 25rem;
+    height: 20rem;
+    overflow-y: auto;
+    box-shadow: var(--box-shadow);
+    padding: 2rem;
+    margin-top: 4rem;
+    left: -4rem;
+    z-index: 1;
+    background-color: white;
+    
+}
+.on{
+    visibility: visible;
+}
+.off{
+    visibility: hidden;
+    
+}
+
+
+
+.header-top-center .header-top-center-input input{
+    height: 4rem;
+    padding: 2rem;
+    font-size: 1.6rem;
+    border-radius: 1rem;
+    outline: none;  
+    /* border-color:transparent ; */
+}
+
+.header-top-center .header-top-center-input::-webkit-scrollbar{
+    
+    width: 0.7rem 1;
+}
+
+.header-top-center .header-top-center-input ul{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-size: 1.5rem;
+    margin-top: 1rem;
+
+}
+.header-top-center .header-top-center-input ul li{
+    padding: 0.6rem;
+    /* transition: 0.5s; */
+}
+.header-top-center .header-top-center-input ul li:hover{
+    background-color: var(--text-color);
+}
+
+.header-top .header-top-center .search-div{
+    position: relative;
+}
+.header-top-center .search-div input{
+    padding-top: 1rem ;
+    padding-bottom: 1rem ;
+    padding-right: 20rem;
+    padding-left: 1rem;
+    border-color: transparent;
+    background-color: transparent;
+    font-size: 1.6rem;
+    outline: none;  
+    
+    
+}
+.header-top .header-top-center .search-div .search-div-span{
+    position: absolute;
+    
+    top: 1.1rem;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+
+/* header-top-right start */
+
+.header-top-right{
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    /* align-items: center; */
+
+    
+}
+.locaton-div-header-top-right{
+    position: relative;
+}
+.locaton-div-header-top-right-box input{
+    padding: 1.3rem;
+    margin-bottom: 2rem;
+    
+}
+.locaton-div-header-top-right .locaton-div-header-top-right-box{
+    box-shadow: var(--box-shadow);
+    width: 23rem;
+    padding: 1rem;
+    align-items: center;
+    font-size: 1.6rem;
+    height: 30rem;
+    /* overflow-y: hidden; */
+    overflow-y: scroll;
+    z-index: 1;
+    background-color: white;
+    
+    
+    
+}
+.locaton-div-header-top-right .locaton-div-header-top-right-box{
+    position: absolute;
+    top: 7rem;
+}
+.locaton-div-header-top-right .locaton-div-header-top-right-box ul{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+   
+}
+.locaton-div-header-top-right .locaton-div-header-top-right-box ul li{
+    border: 0.1rem solid black;
+    padding: 1rem;
+}
+.locaton-div-header-top-right .locaton-div-header-top-right-box ul li:hover{
+    background-color: var(--text-color);
+}
+.header-top-right .locaton-div-header-top-right-name{
+    font-size: 1.9rem;
+    display: flex;
+   
+    text-transform: capitalize;
+    box-shadow: var(--box-shadow);
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 4rem;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+.header-top .header-top-right .header-top-right-ends {
+    display: flex;
+}
+.header-top .header-top-right .header-top-right-ends ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+    font-size: 1.9rem;
+}
+.header-top .header-top-right .header-top-right-ends ul li {
+    cursor: pointer;
+}
+
+/* header-top-right ends... */
+
+
+/* header-buttom- start */
+
+.header-buttom{
+    margin-top: 0.2rem;
+    padding: 1rem;
+    gap: 0.4rem;
+    box-shadow: var(--box-shadow);
+    
+    /* width: 158rem; */
+    
+}   
+.header-b-l-m{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    
+}
+/* left start header bottom */
+.header-b-l-m .header-b-l-m-btn{
+    border:0.2rem solid black;
+    box-shadow: var(--box-shadow);
+    width: 24rem;
+    padding: 1rem 0.4rem;
+    display: flex;align-items: center;justify-content: center; background-color: var(--text-color); border-radius: 1rem; border-color: transparent; cursor: pointer; 
+}
+.header-b-l-m .header-b-l-m-btn span{font-size: 2.6rem; display: flex; align-items: center;}
+.header-b-l-m .header-b-l-m-btn button{border-color: transparent; font-size: 1.5rem; text-transform: capitalize; background-color: transparent; color: var(--main-color); font-weight: bold; cursor: pointer;}
+
+.header-b-l-m .header-b-l-m-ul{
+    overflow-x: hidden;
+    position: absolute;
+    width: 28rem;
+    height: 30rem;
+    /* background-color: #721a1a; */
+    margin-top: 38rem;
+    display: flex;
+    padding: 2rem;
+    font-size: 1.6rem;
+    text-transform: capitalize;
+    box-shadow: var(--box-shadow) ; overflow-y: hidden; overflow-y: scroll; z-index: 1; background-color: white;
+    
+}
+.header-b-l-m-ul ul {display: flex; flex-direction: column; gap: 1rem;}
+.add{
+    visibility: visible;
+}
+.remove{
+    visibility: hidden;
+}
+.header-b-l-m .header-b-l-m-ul li{padding: 1rem; width: 20rem; font-size: 1.8rem; border: 0.2rem solid black;}
+.header-b-l-m .header-b-l-m-ul li:hover{ background-color: var(--text-color);}
+
+
+/* left ends header bottom */
+
+
+/* left start header bottom center */
+
+.header-buttom .header-b-c-m{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.header-buttom .header-b-c-m ul{
+    display: flex;
+    gap: 4rem;
+    font-size: 1.8rem;
+    text-transform: capitalize;
+    font-weight: 500;
+}    
+.header-buttom .header-b-c-m ul li{display: flex; padding: 0.1rem; width: 10rem; align-items: center; justify-content: center;}
+.header-buttom .header-b-r-m{display: flex; align-items: center;justify-content: end;gap: 1rem; }
+.header-buttom .header-b-r-m .header-b-r-m-icon{font-size: 3.5rem; color: var(--text-color);}
+.header-buttom .header-b-r-m .p111{font-size: 3rem; color: var(--text-color); font-weight: bold;}
+.header-buttom .header-b-r-m .p222{font-size: 1.4rem; color: black;}
+
+/* header-buttom- ends */
+
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;  /* যাতে সব কিছুর উপরে থাকে */
+     /* ব্যাকগ্রাউন্ড সাদা দাও যাতে নিচের জিনিস দেখা না যায় */
+     transition: all 0.3s ease;
+}
+
+header .contener {
+    margin-bottom: 0;
+    background-color: var(--main-color);
+}
